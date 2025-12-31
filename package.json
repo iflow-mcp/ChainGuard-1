@@ -1,8 +1,12 @@
 {
-  "name": "chainguard-mcp-server",
+  "name": "@iflow-mcp/n-45div-messarimcp",
+  "type": "module",
   "version": "1.0.0",
   "description": "Multi-chain crime detection MCP server for Cloudflare Workers",
   "main": "src/index.ts",
+  "bin": {
+    "n-45div-messarimcp": "./src/stdio.js"
+  },
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",

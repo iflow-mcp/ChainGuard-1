@@ -716,3 +716,6 @@ export default {
         return new Response('Not Found', { status: 404, headers: corsHeaders });
     }
 };
+
+// Export functions for stdio server
+export { analyzeBitcoinAddress, analyzeEthereumAddress, analyzeHederaAccount, analyzeSolanaWallet, detectRugPullEthereum, detectPumpDumpSolana, analyzeCrossChainActivity, generateCrimeReport, checkAddressReputation };
